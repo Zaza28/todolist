@@ -42,8 +42,8 @@ function getTodos() {
     const items = list.getElementsByClassName("list");
     for (let item of items) {
       item.onclick = function () {
-        this.remove();
         saveTodos();
+        item.remove();
       };
     }
   }
